@@ -5,7 +5,7 @@ This package is useful when you want to use the erwin colors for your evolve web
 [https://github.com/casewise/cpm/wiki](https://github.com/casewise/cpm/wiki)  
 
 Note :  
-Please open the file cwAccordion.less. On line 36, please change  
+Please open the file Evolve\Site\bin\webDesigner\libs\cwBehaviours\cwAccordion.less. On line 36, please change  
 ```
 li.cw-accordion-container:hover{
     div.cw-accordion-header{
