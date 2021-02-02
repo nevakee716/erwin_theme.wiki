@@ -15,6 +15,7 @@ This theme is using the card system, meaning that a layout (accordeon, listbox, 
 |  Search Layout | 2  | x  | full only | 
 |  Complexe Table | 2  |   | full only  |  
 |  HelpText | 2  | x  | full|    
+|  MemoText | 2  | x  | full|  
 |  PropertyTable | 2  | x  | half|  
 |  Flat List | 2  | x  | half|  
 |  Jvector | 2  | x  | full|  
