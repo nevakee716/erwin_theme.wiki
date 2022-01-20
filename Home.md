@@ -28,10 +28,17 @@ This theme is using the card system, meaning that a layout (accordeon, listbox, 
 you can add this text in the node id of your property group or list box to change the size of it.
 
 full
+
 pct75
+
 pct70
+
 pct60
+
 pct50
+
 pct40
+
 pct30
+
 pct25
