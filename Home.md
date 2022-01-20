@@ -23,3 +23,15 @@ This theme is using the card system, meaning that a layout (accordeon, listbox, 
 |  Network| 2  | x  | full only|  
 |  Pivot| 2  |  x (with saved cwpivot only) | full only|  
 |  Custom Query| 2  | x  | full only|  
+
+
+you can add this text in the node id of your property group or list box to change the size of it.
+
+full
+pct75
+pct70
+pct60
+pct50
+pct40
+pct30
+pct25
